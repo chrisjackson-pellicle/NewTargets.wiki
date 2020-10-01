@@ -1,5 +1,3 @@
-# Installing dependencies
-
 ## filter_mega353.py
 
 conda
