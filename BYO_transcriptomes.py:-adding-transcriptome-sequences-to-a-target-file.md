@@ -3,28 +3,25 @@ The `BYO_transcriptomes.py` script can be used to add sequences to the protein-c
 ## Script processes, step-by-step
 
 1. Generate an **alignment** for each gene in your existing target file.
+
 2. Create a Hidden Markov Model (**HMM**) profile using HMMER from each alignment.
+
 3. For each HMM, **search** each transcriptome in the user-provided folder.
+
 4. **Add** transcriptome hits to each gene alignment.
-5. **Trim** the 5' and 3' termini of transcriptome hits to the longest of a given set of reference taxa sequences (defaults to *Arabidopsis thaliana*, *Amborella trichopoda*, *Oryza sativa* for Angiosperm353 target files. The user can supply alternative taxa using the `-trim_to_refs` option). 
-6. In cases where a transcriptome hit sequence is <85% (user-adjustable value using the `-length_percentage` option) the length of the longest original target file sequence for a given gene, the closest related target file sequence was identified using a distance matrix, and the transcriptome hit sequence was extended by **grafting** with the 5' and/or 3' termini of the closest related sequence. **IMPORTANT**: the resulting target file sequence was therefore a **chimeric construct**, and these cases are flagged in the sequence name. This grafting process was necessary as HybPiper translates a single chosen target file sequence for each gene and sample, and the resulting protein sequence is used as a query in Exonerate to search against assembled nucleotide contigs, using the protein2genome model. Consequently, short protein queries recover truncated nucleotide loci sequences, even if longer contigs have been successfully assembled.
 
+5. **Trim** the 5' and 3' termini of transcriptome hits to the longest of a given set of reference taxa sequences (defaults to *Arabidopsis thaliana*, *Amborella trichopoda*, or *Oryza sativa* for Angiosperm353 target files. The user can supply alternative taxa using the `-trim_to_refs` option). 
+6. In cases where a transcriptome hit sequence is <85% (user-adjustable value using the `-length_percentage` option) the length of the longest original target file sequence for a given gene, the closest related target file sequence was identified using a distance matrix, and the transcriptome hit sequence was extended by **grafting** with the 5' and/or 3' termini of the closest related sequence. **IMPORTANT**: the resulting target file sequence was therefore a **chimeric construct**, and these cases are flagged in the sequence name (e.g. `>JOIS_grafted_with_Arath-4893`). This grafting process was necessary as HybPiper translates a single chosen target file sequence for each gene and sample, and the resulting protein sequence is used as a query in Exonerate to search against assembled nucleotide contigs, using the protein2genome model. Consequently, short protein queries recover truncated nucleotide loci sequences, even if longer contigs have been successfully assembled.
 
+6. After trimming and grafting, all sequences are **checked for stop codons** by translating them in the first reading frame. If any are found, the second and third reading frames are checked. If an open reading frame is successfully found, the 5' end of the sequence is altered so that it starts in the correct reading frame. A single stop codon can occur in the final 10 codons of any given sequence, to allow for cases where some existing target genes end with a stop codon.
 
+7. If no open reading frame can be found, a second correction step is performed using Exonerate, similar to the process used by HybPiper. For each gene, the sequence corresponding to the longest of the taxon sequences provided for alignment trimming (defaults to *Arabidopsis thaliana*, *Amborella trichopoda*, or *Oryza sativa* for Angiosperm353 target files. The user can supply alternative taxa using the `-trim_to_refs` option) is translated, and used as a protein query against the nucleotide sequence with frameshifts using the protein2genome model. This model is aware of both introns and frameshifts. If more than one hit region is found, hits are ordered, redundant hit ranges (which can occur if your protein has repeats) are removed, and any overlaps are trimmed. If a single hit is found, frameshifts and introns are removed. In both cases, **a frameshift- and intron-free sequence is produced**. This sequence is then checked for stop codons. If one is found (which can happen when in-frame stop codons are present in the transcript, perhaps due to sequencing/assembly errors, or perhaps these codons are subject to RNA-editing etc) the sequence is removed from the final target file and written to folder '13_gene_sequences_with_uncorrected_frameshifts'. 
 
+    **Note**: If your transcript hit diverges from the protein reference in some regions of the protein, Exonerate might not find a match for that region. In such cases, the region(s) between transcript Exonerate hits are padded with Ns, corresponding to the number of codons present in the reference query at these positions (x3).  
 
+#### **IMPORTANT:**
 
-
-
-
-
-1) After trimming and grafting, all sequences are checked for stop codons by translating them in the first reading frame. If any are found, the second and third reading frames are checked. If an open reading frame is successfully found, the 5' end of the sequence is altered so that it starts in the correct reading frame. A single stop codon can occur in the final 10 codons of any given sequence, to allow for cases where some existing target genes end with a stop codon.
-
-2) If no open reading frame can be found, a second correction step is performed using Exonerate, similar to the process used by HybPiper. For each gene, the sequence corresponding to the longest of the taxon sequences provided for alignment trimming (defaulting to *Arabidopsis*, *Oryza* and *Amborella*) is translated, and used as a protein query against the nucleotide sequence with frameshifts using the protein2genome model. This model is aware of both introns and frameshifts. If more than one hit region is found, hits are ordered, redundant hit ranges (which can occur if your protein has repeats) are removed, and any overlaps are trimmed. If a single hit is found, frameshifts and introns are removed. In both cases, a frameshift- and intron-free sequence is produced. This sequence is then checked for stop codons. If one is found (which can happen when in-frame stop codons are present in the transcript, perhaps due to sequencing/assembly errors, or perhaps these codons are subject to RNA-editing etc) the sequence is removed from the final target file and written to folder '13_gene_sequences_with_uncorrected_frameshifts'. 
-
-**Note**: If your transcript hit diverges from the protein reference in some regions of the protein, Exonerate might not find a match for that region. In such cases, the region(s) between transcript Exonerate hits are padded with Ns, corresponding to the number of codons present in the reference query at these positions (x3).  
-
-**Note**: describe trimming and grafting process, which mean that newly added sequences should NOT be used for phylogenetic analyses themselves.
+To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.g. `>JOIS_grafted_with_Arath-4893`), they represent **chimeric sequences** and **should NOT be used for phylogenetic analyses in that form!**  
 
 
 
