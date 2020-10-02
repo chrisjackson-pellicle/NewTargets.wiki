@@ -73,6 +73,9 @@ To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.
 
 4. The script option `-external_program_threads` specifies the number of threads used by each concurrently running process/program (default is 1), for programs that support the use of multiple threads. For example, providing the option `-external_program_threads 4 -python_threads 4` will result in the launch of four MAFFT alignments, each using four threads (and thus 16 threads in total).
 
+## Output files and folders
+
+Insert...
 
 ---
 
