@@ -20,18 +20,39 @@ You should then be able to run the script successfully. To exit the conda NewTar
 
 ### Using a Singularity container
 
+Set this up...
+
 ---
 # BYO_transcriptomes.py
 
-This script requires has some additional dependencies:
+This script requires has some additional dependencies. The full list of requirements is:
 
+- Python 3.7 or higher
+- [BioPython][1] 1.76 or higher
 - [EXONERATE][4] 2.4.0
 - [HMMER][5] 3.2.1 or higher
 - [MAFFT][6] 7.407 or higher
 
 ### Installing with conda  
+You can use the conda NewTargets environment to install the additional dependencies. Enter the environment (`conda activate NewTargets`) and install as follows:
+
+Make sure you've added the [bioconda channel][7] with the commands:
+```
+conda config --add channels defaults
+conda config --add channels bioconda
+conda config --add channels conda-forge
+```
+
+Then, install the dependencies with the commands:
+```
+conda install -c bioconda exonerate=2.4.0
+conda install -c bioconda hmmer
+conda install -c bioconda mafft
+```
 
 ### Using a Singularity container
+
+Set this up...
 
 
 [1]: https://biopython.org/wiki/Download "Link to BioPython download page"
@@ -40,3 +61,4 @@ This script requires has some additional dependencies:
 [4]: https://www.ebi.ac.uk/about/vertebrate-genomics/software/exonerate/ "Link to EXONERATE download page"
 [5]: http://hmmer.org/ "Link to HMMER download page"
 [6]: https://mafft.cbrc.jp/alignment/software/ "Link to MAFFT download page"
+[7]: https://bioconda.github.io/user/install.html#set-up-channels "Link the conda channel setup"
