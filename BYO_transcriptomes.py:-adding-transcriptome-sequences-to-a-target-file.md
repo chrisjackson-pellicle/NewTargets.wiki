@@ -19,7 +19,7 @@ The `BYO_transcriptomes.py` script can be used to add sequences to the protein-c
 
     **Note**: If your transcript hit diverges from the protein reference in some regions of the protein, Exonerate might not find a match for that region. In such cases, the region(s) between transcript Exonerate hits are padded with Ns, corresponding to the number of codons present in the reference query at these positions (x3).  
 
-8. Finally, sequences areextracted from each gene alignment, gap positions areremoved, and all sequences areconcatenated to create a new target file.
+8. Finally, sequences are extracted from each gene alignment, gap positions are removed, and all sequences are concatenated to create a new target file.
 
 #### **IMPORTANT:**
 
