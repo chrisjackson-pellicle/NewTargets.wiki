@@ -34,7 +34,7 @@ To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.
 
 ## File formatting
 
-1. In your target file, gene sequences should be grouped and differentiated by a suffix in the fasta header, consisting of an dash followed by an ID unique to each gene, e.g.:
+1. In your target file, gene sequences should be grouped and differentiated by a suffix in the fasta header, consisting of a dash followed by an ID unique to each gene, e.g.:
 
         >AJFN-4471
         AATGTTATACAGGATGAAGAGAAACTGAAT...
