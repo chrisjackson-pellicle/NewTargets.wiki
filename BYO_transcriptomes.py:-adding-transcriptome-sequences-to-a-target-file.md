@@ -1,4 +1,4 @@
-## Full `BYO_tranascriptomes.y` usage
+## Full options `BYO_tranascriptomes.y`
 ```
 python BYO_transcriptome.py [-h] [-num_hits_to_recover <integer>]
                             [-python_threads <integer>]
