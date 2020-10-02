@@ -77,7 +77,7 @@ optional arguments:
                         "filtered_target_file.fasta"
   -report_filename REPORT_FILENAME
                         Filename for the report file. Default is
-                        "new_sequences_added.csv"
+                        "samples_in_filtered_target_file.csv"
   -list_filtering_options
                         Writes a file named 'filtering_options.csv',
                         containing a list of codes and names that can be used
