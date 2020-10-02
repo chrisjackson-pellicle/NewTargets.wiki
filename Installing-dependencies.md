@@ -1,6 +1,6 @@
 All dependencies can be installed manually, as long as they in your `$PATH`. However, one of the options below is recommended. 
 
-## filter_mega353.py
+# filter_mega353.py
 
 The only dependencies for `filter_mega353.py` are Python (tested with Python version 3.7), [BioPython][1] (tested with version 1.76) and [pandas][3].
 
@@ -21,7 +21,7 @@ You should then be able to run the script successfully. To exit the conda NewTar
 ### Using a Singularity container
 
 ---
-## BYO_transcriptomes.py
+# BYO_transcriptomes.py
 
 This script requires has some additional dependencies:
 
