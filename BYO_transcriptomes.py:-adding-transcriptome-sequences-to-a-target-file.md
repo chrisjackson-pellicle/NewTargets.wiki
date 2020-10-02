@@ -35,6 +35,7 @@ The `BYO_transcriptomes.py` script can be used to add sequences to the protein-c
     `-trim_to_refs species1_name -trim_to_refs species2_name`
 
 
+---
 
 ## Full options for `BYO_transcriptomes.y`
 ```
