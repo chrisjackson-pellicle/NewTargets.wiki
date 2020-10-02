@@ -1,4 +1,4 @@
-The `BYO_transcriptome.py` script can be used to add sequences to protein-coding gene references in a bait-capture target file, using a user-provided set of transcriptomes.
+The `BYO_transcriptome.py` script can be used to add sequences from any transcriptome to any protein-coding nucleotide target file.
 
 ## Script workflow, step-by-step
 
