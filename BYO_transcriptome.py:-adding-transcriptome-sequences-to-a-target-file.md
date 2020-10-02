@@ -118,7 +118,7 @@ optional arguments:
   -skip_exonerate_frameshift_fix
                         Do not use Exonerate to fix frameshifts; discard such
                         sequences instead
-
+```
 ---
 
 ## Output files and folders
