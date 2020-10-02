@@ -14,12 +14,20 @@ conda install -c anaconda biopython
 conda install pandas
 ```
 
-You should then be able to run the script successfully.
+You should then be able to run the script successfully. To exit the conda NewTargets environment, use the command:
+
+`conda deactivate`
 
 ### Using a Singularity container
 
 ---
 ## BYO_transcriptomes.py
+
+This script requires has some additional dependencies:
+
+- [EXONERATE][4] 2.4.0
+- [HMMER][5] 3.2.1 or higher
+- [MAFFT][6] 7.407 or higher
 
 ### Installing with conda  
 
@@ -29,3 +37,6 @@ You should then be able to run the script successfully.
 [1]: https://biopython.org/wiki/Download "Link to BioPython download page"
 [2]: https://docs.conda.io/en/latest/miniconda.html "Link to miniconda download page"
 [3]: https://pandas.pydata.org/pandas-docs/stable/getting_started/install.html "Link to pandas installation instructions"
+[4]: https://www.ebi.ac.uk/about/vertebrate-genomics/software/exonerate/ "Link to EXONERATE download page"
+[5]: http://hmmer.org/ "Link to HMMER download page"
+[6]: https://mafft.cbrc.jp/alignment/software/ "Link to MAFFT download page"
