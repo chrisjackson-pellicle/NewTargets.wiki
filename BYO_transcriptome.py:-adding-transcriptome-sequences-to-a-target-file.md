@@ -75,7 +75,7 @@ To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.
 
 ---
 
-## Full options for `BYO_transcriptome.y`
+## Full options for `BYO_transcriptome.py`
 ```
 python BYO_transcriptome.py [-h] [-num_hits_to_recover <integer>]
                             [-python_threads <integer>]
