@@ -2,7 +2,10 @@ All dependencies can be installed manually, as long as they in your `$PATH`. How
 
 # filter_mega353.py
 
-The only dependencies for `filter_mega353.py` are Python (tested with Python version 3.7), [BioPython][1] (tested with version 1.76) and [pandas][3].
+The dependencies for `filter_mega353.py` are:
+-Python (tested with Python version 3.7)
+-[BioPython][1] (tested with version 1.76) 
+-[pandas][3].
 
 ### Installing with conda 
 If you are using the [conda][2] package and environment manager (recommended), you can create a new environment for the NewTarget scripts and install the dependencies as follows:
