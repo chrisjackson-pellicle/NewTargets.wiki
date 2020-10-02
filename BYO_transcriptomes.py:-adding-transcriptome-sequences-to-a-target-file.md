@@ -2,7 +2,7 @@ The `BYO_transcriptomes.py` script can be used to add sequences to the protein-c
 
 ## Script workflow, step-by-step
 
-[[https://github.com/chrisjackson-pellicle/NewTargets/blob/master/BYO_transcriptomes_workflow.jpg|alt="BYO_transcriptomes.py workflow"]]
+[[https://github.com/chrisjackson-pellicle/NewTargets/blob/master/BYO_transcriptomes_workflow.jpg|BYO_transcriptomes.py workflow]]
 
 1. Generate an **alignment** for each gene in your existing target file.
 
