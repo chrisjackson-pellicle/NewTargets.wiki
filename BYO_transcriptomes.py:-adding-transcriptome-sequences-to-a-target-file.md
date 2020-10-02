@@ -1,4 +1,42 @@
-## Full options `BYO_tranascriptomes.y`
+The `BYO_transcriptomes.py` script can be used to add sequences to the protein-coding gene references in a bait-capture target file, using a chosen set of transcriptomes.
+
+## Important considerations
+
+1. In your target file, gene sequences should be grouped and differentiated by a suffix in the fasta header, consisting of an dash followed by an ID unique to each gene, e.g.:
+
+        >AJFN-4471
+        AATGTTATACAGGATGAAGAGAAACTGAAT...
+        >Ambtr-4471
+        AGTGTTATTCAAGATGAAGATGTATTGTCG...
+        >Ambtr-4527
+        GAGGAGCGGGTGATTGCCTTGGTCGTTGGT...
+    	>Arath-4691
+        GAGCTTGGATCTATCGCTTGCGCAGCTCTC...
+        >BHYC-4691
+        GAAGTGAACTGTGTTGCTTGTGGGTTTCTT...
+    	etc.
+
+2. Your transcriptomes should be named with a unique identifier; this can optionally be followed by a dash and additional text, e.g.:
+
+        AVJK.fa
+        PPPZ.fa
+        etc.
+
+        or
+
+        AVJK-SOAPdenovo-Trans-assembly.fa
+        PPPZ-SOAPdenovo-Trans-assembly.fa
+        etc.	
+
+3. In the summary report, the sum of new sequences added might differ slightly from the difference between the total number of sequences in the original vs new target files, if the transcriptomes searched already have sequences present in the target file provided.
+
+4. If you are providing your own target taxon names for use in transcriptome hit trimming and frameshift correction (using the -trim_to_refs <taxon_name> flag), you need to provide each taxon name separately e.g.
+
+    `-trim_to_refs species1_name -trim_to_refs species2_name`
+
+
+
+## Full options for `BYO_transcriptomes.y`
 ```
 python BYO_transcriptome.py [-h] [-num_hits_to_recover <integer>]
                             [-python_threads <integer>]
