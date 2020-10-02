@@ -1,8 +1,16 @@
 The `BYO_transcriptomes.py` script can be used to add sequences to the protein-coding gene references in a bait-capture target file, using a chosen set of transcriptomes.
 
-## Step-by-step
+## Script processes, step-by-step
 
-1. 
+1. Generate an **alignment** for each gene in your existing target file.
+2. Create a Hidden Markov Model (**HMM**) profile using HMMER from each alignment.
+3. For each HMM, **search** each transcriptome in the user-provided folder.
+4. **Add** transcriptome hits to each gene alignment.
+5. **Trim** the 5' and 3' termini of transcriptome hits to the longest of a given set of reference taxa sequences (defaults to *Arabidopsis thaliana*, *Amborella trichopoda*, *Oryza sativa* for Angiosperm353 target files. The user can supply alternative taxa using the `-trim_to_refs` option). 
+6. In cases where a transcriptome hit sequence is <85% (user-adjustable value using the `-length_percentage` option) the length of the longest original target file sequence for a given gene, the closest related target file sequence was identified using a distance matrix, and the transcriptome hit sequence was extended by **grafting** with the 5' and/or 3' termini of the closest related sequence. **IMPORTANT**: the resulting target file sequence was therefore a **chimeric construct**, and these cases are flagged in the sequence name. This grafting process was necessary as HybPiper translates a single chosen target file sequence for each gene and sample, and the resulting protein sequence is used as a query in Exonerate to search against assembled nucleotide contigs, using the protein2genome model. Consequently, short protein queries recover truncated nucleotide loci sequences, even if longer contigs have been successfully assembled.
+
+
+
 
 
 
@@ -23,7 +31,7 @@ The `BYO_transcriptomes.py` script can be used to add sequences to the protein-c
 
 
 
-## Important considerations
+## File formatting
 
 1. In your target file, gene sequences should be grouped and differentiated by a suffix in the fasta header, consisting of an dash followed by an ID unique to each gene, e.g.:
 
@@ -51,9 +59,12 @@ The `BYO_transcriptomes.py` script can be used to add sequences to the protein-c
         PPPZ-SOAPdenovo-Trans-assembly.fa
         etc.	
 
-3. In the summary report, the sum of new sequences added might differ slightly from the difference between the total number of sequences in the original vs new target files, if the transcriptomes searched already have sequences present in the target file provided.
 
-4. If you are providing your own target taxon names for use in transcriptome hit trimming and frameshift correction (using the -trim_to_refs <taxon_name> flag), you need to provide each taxon name separately e.g.
+## General considerations
+
+1. In the summary report, the sum of new sequences added might differ slightly from the difference between the total number of sequences in the original vs new target files, if the transcriptomes searched already have sequences present in the target file provided.
+
+2. If you are providing your own target taxon names for use in transcriptome hit trimming and frameshift correction (using the -trim_to_refs <taxon_name> option), you need to provide each taxon name separately e.g.
 
     `-trim_to_refs species1_name -trim_to_refs species2_name`
 
