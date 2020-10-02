@@ -1,6 +1,6 @@
 The `BYO_transcriptomes.py` script can be used to add sequences to the protein-coding gene references in a bait-capture target file, using a chosen set of transcriptomes.
 
-## Script processes, step-by-step
+## Script workflow, step-by-step
 
 1. Generate an **alignment** for each gene in your existing target file.
 
@@ -18,6 +18,8 @@ The `BYO_transcriptomes.py` script can be used to add sequences to the protein-c
 7. If no open reading frame can be found, a second correction step is performed using Exonerate, similar to the process used by HybPiper. For each gene, the sequence corresponding to the longest of the taxon sequences provided for alignment trimming (defaults to *Arabidopsis thaliana*, *Amborella trichopoda*, or *Oryza sativa* for Angiosperm353 target files. The user can supply alternative taxa using the `-trim_to_refs` option) is translated, and used as a protein query against the nucleotide sequence with frameshifts using the protein2genome model. This model is aware of both introns and frameshifts. If more than one hit region is found, hits are ordered, redundant hit ranges (which can occur if your protein has repeats) are removed, and any overlaps are trimmed. If a single hit is found, frameshifts and introns are removed. In both cases, **a frameshift- and intron-free sequence is produced**. This sequence is then checked for stop codons. If one is found (which can happen when in-frame stop codons are present in the transcript, perhaps due to sequencing/assembly errors, or perhaps these codons are subject to RNA-editing etc) the sequence is removed from the final target file and written to folder '13_gene_sequences_with_uncorrected_frameshifts'. 
 
     **Note**: If your transcript hit diverges from the protein reference in some regions of the protein, Exonerate might not find a match for that region. In such cases, the region(s) between transcript Exonerate hits are padded with Ns, corresponding to the number of codons present in the reference query at these positions (x3).  
+
+8. Finally, sequences areextracted from each gene alignment, gap positions areremoved, and all sequences areconcatenated to create a new target file.
 
 #### **IMPORTANT:**
 
@@ -64,6 +66,10 @@ To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.
 2. If you are providing your own target taxon names for use in transcriptome hit trimming and frameshift correction (using the -trim_to_refs <taxon_name> option), you need to provide each taxon name separately e.g.
 
     `-trim_to_refs species1_name -trim_to_refs species2_name`
+
+3. The option `-python_threads` ...
+
+4. The option `-external_program_threads` ...
 
 
 ---
