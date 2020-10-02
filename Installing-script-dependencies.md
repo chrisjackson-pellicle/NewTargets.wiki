@@ -54,6 +54,10 @@ conda install -c bioconda hmmer
 conda install -c bioconda mafft
 ```
 
+You should then be able to run the script successfully. To exit the conda NewTargets environment, use the command:
+
+`conda deactivate`
+
 ### Using a Singularity container
 
 Set this up...
