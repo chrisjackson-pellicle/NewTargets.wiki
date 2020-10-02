@@ -30,7 +30,7 @@ Blutaparon vermiculare
 ```
 
 **NOTE**: not all 'levels' in the select file need to be specified. A non-redundant list of 'Target_name' four-letter codes
-will be used to select sequences for the filtered bait file. Also note that it doesn't matter if your sample identifiers are not placed under the correct headings (in square brackets) - these headings are provided for clarity only. 
+will be used to select sequences for the filtered bait file. Also note that it doesn't matter if your sample identifiers are not placed under the correct headings (in square brackets) - these headings are provided for clarity only and are ignored by the script. 
 
 This select file should be provided to the script using the command:
 
