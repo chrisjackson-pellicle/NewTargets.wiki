@@ -50,7 +50,7 @@ The GitHub repository provides the comma-separated values file `filtering_option
 
 
 
-**NOTE**: you can re-produce the `filtering_options.csv` file using the command:
+**NOTE**: you can reproduce the `filtering_options.csv` file using the command:
 
 `python filter_mega353.py -list_filtering_options`
 
