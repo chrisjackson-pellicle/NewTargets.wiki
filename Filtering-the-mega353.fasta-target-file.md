@@ -30,11 +30,13 @@ Blutaparon vermiculare
 ```
 
 **NOTE**: not all 'levels' in the select file need to be specified. A non-redundant list of 'Target_name' four-letter codes
-will be used to select sequences for the filtered bait file. Also note that it doesn't matter if your sample identifiers are not placed under the correct heading (in square brackets) - these headings are provided for clarity only. 
+will be used to select sequences for the filtered bait file. Also note that it doesn't matter if your sample identifiers are not placed under the correct headings (in square brackets) - these headings are provided for clarity only. 
 
 This select file should be provided to the script using the command:
 
 `python filter_mega353.py mega353.fasta select_file.txt`
+
+---
 
 The GitHub repository provides the comma-separated values file `filtering_options.csv`, which is best viewed in your preferred spreadsheet program. It contains all sample identifiers that can be used in the `select_file`, e.g.:
 
