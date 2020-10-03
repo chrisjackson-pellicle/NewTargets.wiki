@@ -133,7 +133,7 @@ However, most steps in the script pipeline write results to a separate folder, w
 
 - **`01_target_gene_fasta_files`**
 
-   A fasta file for each gene in the target file provided.  
+   A multi-fasta file for each gene in the target file provided.  
 
 - **`02_target_gene_alignment`**
 
