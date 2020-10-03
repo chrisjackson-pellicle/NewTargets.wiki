@@ -34,7 +34,7 @@ will be used to select sequences for the filtered bait file. Also note that it d
 
 This select file should be provided to the script using the command:
 
-`python filter_mega353.py mega353.fasta select_file.txt`
+`python filter_mega353.py mega353.fasta select_file_example.txt`
 
 ---
 
