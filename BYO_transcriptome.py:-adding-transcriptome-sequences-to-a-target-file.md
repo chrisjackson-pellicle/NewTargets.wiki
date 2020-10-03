@@ -181,11 +181,11 @@ However, most steps in the script pipeline write results to a separate folder, w
 
 - `13_gene_sequences_with_uncorrected_frameshifts`
 
-   Description here.
+   A folder for each gene where sequence frameshift/internal stop-codon corrections were *unsuccessfully* attempted using Exonerate. Each folder contains a fasta file of transcript hits that could not be corrected.
 
 - `14_gene_exonerate_results`
 
-   Description here.
+   A folder for each gene where sequence frameshift/internal stop-codon corrections were attempted using Exonerate. Each folder contains input and output files from the Exonerate search, as well as a fasta file of corrected sequences if the process was successful.
 
 - `15_final_seqs_alignments`
 
