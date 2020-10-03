@@ -123,9 +123,16 @@ optional arguments:
 
 ## Output files and folders
 
-- 01_etc
+If everything goes according to plan, the two main output folders of interest will be:
+
+- `17_mega_target_file`. A folder containing the final target file `BYO_target.fasta`.
+- `18_reports`. A folder containing the general report file `summary_report.csv`, and the file `report_per_gene.csv` containing a presence/absence matrix of transcriptome hits for each gene/transcriptome.
+
+However, most steps in the script pipeline write results to a separate folder, which can be useful for troubleshooting. These are:
+
+- `01_et`c
 
   Text here
-- 02_etc
+- `02_etc`
 
   Text here
