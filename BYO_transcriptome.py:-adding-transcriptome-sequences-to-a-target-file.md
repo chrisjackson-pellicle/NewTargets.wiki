@@ -131,75 +131,75 @@ If everything goes according to plan, the **two main output folders** of interes
 However, most steps in the script pipeline write results to a separate folder, which can be useful for troubleshooting. These are:
 
 
-- `01_target_gene_fasta_files`
+- **`01_target_gene_fasta_files`**
 
    A fasta file for each gene in the target file provided.  
 
-- `02_target_gene_alignment`
+- **`02_target_gene_alignment`**
 
    Alignments of the single-gene fasta files, generated with MAAFT.
 
-- `03_target_gene_hmms`
+- **`03_target_gene_hmms`**
 
    Hidden Markov Model (HMM) profiles derived from the single gene alignments using HMMER.
 
-- `04_target_gene_hmm_hits`
+- **`04_target_gene_hmm_hits`**
 
    A folder for each gene, containing transcriptome hit fasta files for each transcriptome provided (if a hit was found).
 
-- `05_target_gene_hmm_logs`
+- **`05_target_gene_hmm_logs`**
 
    HMMER log files from HMM searches of each transcriptome.
 
-- `06_align_extractions`
+- **`06_align_extractions`**
 
    Per-gene alignments of transcriptome hit sequences with original target-file sequences, generated with MAAFT.
 
-- `07_gene_sequences_with_Ns`
+- **`07_gene_sequences_with_Ns`**
 
    A folder for each gene that had transcriptome hits containing 'N' characters, containing the sequences in a single fasta file.
 
-- `08_trimmed_alignments`
+- **`08_trimmed_alignments`**
 
    Per-gene alignments from folder `06_align_extractions`, with the 5' and 3' termini of any transcriptome hits trimmed to the longest of the reference sequences provided (using the `-trim_to_refs` option) or one of *Arabidopsis thaliana*, *Amborella trichopoda*, or *Oryza sativa* (default taxa for Angiosperms353 datasets).
 
-- `09_grafting_sequence_alignments`
+- **`09_grafting_sequence_alignments`**
 
    Description here.
 
-- `10_seqs_to_add`
+- **`10_seqs_to_add`**
 
    Description here.
 
-- `11_final_seqs`
+- **`11_final_seqs`**
 
    Description here.
 
-- `12_gene_sequences_with_frameshifts`
+- **`12_gene_sequences_with_frameshifts`**
 
    Description here.
 
-- `13_gene_sequences_with_uncorrected_frameshifts`
+- **`13_gene_sequences_with_uncorrected_frameshifts`**
 
    A folder for each gene where sequence frameshift/internal stop-codon corrections were *unsuccessfully* attempted using Exonerate. Each folder contains a fasta file of transcript hits that could not be corrected.
 
-- `14_gene_exonerate_results`
+- **`14_gene_exonerate_results`**
 
    A folder for each gene where sequence frameshift/internal stop-codon corrections were attempted using Exonerate. Each folder contains input and output files from the Exonerate search, as well as a fasta file of corrected sequences if the process was successful.
 
-- `15_final_seqs_alignments`
+- **`15_final_seqs_alignments`**
 
    Per-gene alignments from fast files in folder `11_final_seqs`. These are provided for troubleshooting and diagnostic purposes.
 
-- `16_final_seqs_alignments_with_warnings`
+- **`16_final_seqs_alignments_with_warnings`**
 
    Alignment fasta files for genes where at least one newly added sequence is longer than expected (as defined by 1.1x the length of the longest original target file sequence. In most cases this is likely due to the presence of an in-frame intron in the transcriptome sequence.
 
-- `17_mega_target_file`
+- **`17_mega_target_file`**
 
    A folder containing the final target file `BYO_target.fasta`.
 
-- `18_reports`
+- **`18_reports`**
 
    A folder containing the general report file `summary_report.csv`, and the file `report_per_gene.csv` containing a presence/absence matrix of transcriptome hits for each gene/transcriptome.
 
