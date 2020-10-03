@@ -130,9 +130,76 @@ If everything goes according to plan, the two main output folders of interest wi
 
 However, most steps in the script pipeline write results to a separate folder, which can be useful for troubleshooting. These are:
 
-- `01_et`c
 
-  Text here
-- `02_etc`
+- `01_target_gene_fasta_files`
 
-  Text here
+   Description here.
+
+- `02_target_gene_alignment`
+
+   Description here.
+
+- `03_target_gene_hmms`
+
+   Description here.
+
+- `04_target_gene_hmm_hits`
+
+   Description here.
+
+- `05_target_gene_hmm_logs`
+
+   Description here.
+
+- `06_align_extractions`
+
+   Description here.
+
+- `07_gene_sequences_with_Ns`
+
+   Description here.
+
+- `08_trimmed_alignments`
+
+   Description here.
+
+- `09_grafting_sequence_alignments`
+
+   Description here.
+
+- `10_seqs_to_add`
+
+   Description here.
+
+- `11_final_seqs`
+
+   Description here.
+
+- `12_gene_sequences_with_frameshifts`
+
+   Description here.
+
+- `13_gene_sequences_with_uncorrected_frameshifts`
+
+   Description here.
+
+- `14_gene_exonerate_results`
+
+   Description here.
+
+- `15_final_seqs_alignments`
+
+   Description here.
+
+- `16_final_seqs_alignments_with_warnings`
+
+   Description here.
+
+- `17_mega_target_file`
+
+   Description here.
+
+- `18_reports`
+
+   Description here.
+
