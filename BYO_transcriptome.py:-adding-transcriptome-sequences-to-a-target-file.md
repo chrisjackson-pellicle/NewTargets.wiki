@@ -133,27 +133,27 @@ However, most steps in the script pipeline write results to a separate folder, w
 
 - `01_target_gene_fasta_files`
 
-   Description here.
+   A fasta file for each gene in the target file provided.  
 
 - `02_target_gene_alignment`
 
-   Description here.
+   Alignments of the single-gene fasta files, generated with MAAFT.
 
 - `03_target_gene_hmms`
 
-   Description here.
+   Hidden Markov Model (HMM) profiles derived from the single gene alignments using HMMER.
 
 - `04_target_gene_hmm_hits`
 
-   Description here.
+   A folder for each gene, containing transcriptome hit fasta files for each transcriptome provided (if a hit was found).
 
 - `05_target_gene_hmm_logs`
 
-   Description here.
+   HMMER log files from HMM searches of each transcriptome.
 
 - `06_align_extractions`
 
-   Description here.
+   Per-gene alignments of transcriptome hit sequences with original target-file sequences, generated with MAAFT.
 
 - `07_gene_sequences_with_Ns`
 
