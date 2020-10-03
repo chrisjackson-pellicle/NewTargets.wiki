@@ -8,7 +8,7 @@ The `filter_mega353.py` script requires a `select_file`, which is simply a text 
 4. Order names
 5. Broader group/clade names 
 
-Any combination of these identifiers can be used. An example select file, `select_file.txt`, might contain:
+Any combination of these identifiers can be used. An example select file, `select_file_example.txt`, might contain:
 
 ```
 [Target_name]
