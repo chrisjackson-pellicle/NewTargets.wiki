@@ -189,7 +189,7 @@ However, most steps in the script pipeline write results to a separate folder, w
 
 - `15_final_seqs_alignments`
 
-   Description here.
+   Per-gene alignments from fast files in folder `11_final_seqs`. These are provided for troubleshooting and diagnostic purposes.
 
 - `16_final_seqs_alignments_with_warnings`
 
@@ -197,9 +197,9 @@ However, most steps in the script pipeline write results to a separate folder, w
 
 - `17_mega_target_file`
 
-   Description here.
+   A folder containing the final target file `BYO_target.fasta`.
 
 - `18_reports`
 
-   Description here.
+   A folder containing the general report file `summary_report.csv`, and the file `report_per_gene.csv` containing a presence/absence matrix of transcriptome hits for each gene/transcriptome.
 
