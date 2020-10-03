@@ -123,7 +123,7 @@ optional arguments:
 
 ## Output files and folders
 
-If everything goes according to plan, the two main output folders of interest will be:
+If everything goes according to plan, the **two main output folders** of interest will be:
 
 - `17_mega_target_file`. A folder containing the final target file `BYO_target.fasta`.
 - `18_reports`. A folder containing the general report file `summary_report.csv`, and the file `report_per_gene.csv` containing a presence/absence matrix of transcriptome hits for each gene/transcriptome.
