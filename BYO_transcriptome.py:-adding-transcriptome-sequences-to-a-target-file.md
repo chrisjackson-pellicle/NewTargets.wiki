@@ -157,11 +157,11 @@ However, most steps in the script pipeline write results to a separate folder, w
 
 - `07_gene_sequences_with_Ns`
 
-   Description here.
+   A folder for each gene that had transcriptome hits containing 'N' characters, containing the sequences in a single fasta file.
 
 - `08_trimmed_alignments`
 
-   Description here.
+   Per-gene alignments from folder `06_align_extractions`, with the 5' and 3' termini of any transcriptome hits trimmed the longest of the reference sequence provided (using the `-trim_to_refs` option) or one of XXXX (default taxa for Angiosperms353 datasets).
 
 - `09_grafting_sequence_alignments`
 
