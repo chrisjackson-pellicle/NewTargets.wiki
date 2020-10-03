@@ -1,6 +1,6 @@
 The `BYO_transcriptome.py` script can be used to add sequences from any transcriptome to any protein-coding nucleotide target file.
 
-## Script workflow, step-by-step
+## Step-by-step workflow
 
 [[https://github.com/chrisjackson-pellicle/NewTargets/blob/master/BYO_transcriptomes_workflow.jpg|BYO_transcriptomes.py workflow]]
 
