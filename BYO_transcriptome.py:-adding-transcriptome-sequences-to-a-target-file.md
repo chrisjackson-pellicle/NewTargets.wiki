@@ -25,7 +25,7 @@ The `BYO_transcriptome.py` script can be used to add sequences from any transcri
 
 #### **IMPORTANT:**
 
-To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.g. `>JOIS_grafted_with_Arath-4893`), they represent **chimeric sequences** and **should NOT be used for phylogenetic analyses in that form!**  
+To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.g. `>JOIS_grafted_with_Arath-4893`), they represent **chimeric sequences** and **should NOT be used for phylogenetic analyses!**  
 
 
 
