@@ -193,7 +193,7 @@ However, most steps in the script pipeline write results to a separate folder, w
 
 - `16_final_seqs_alignments_with_warnings`
 
-   Description here.
+   Alignment fasta files for genes where at least one newly added sequence is longer than expected (as defined by 1.1x the length of the longest original target file sequence. In most cases this is likely due to the presence of an in-frame intron in the transcriptome sequence.
 
 - `17_mega_target_file`
 
