@@ -71,7 +71,7 @@ To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.
 
 3. The script option `-python_threads` effectively allows the user to specify the number of processes/programs (e.g. MAFFT alignments) that the script will launch concurrently. For example, providing the option `-python_threads 4` will result in four MAFFT gene alignments being launched at the same time, each running on a single thread by default (see below). 
 
-4. The script option `-external_program_threads` specifies the number of threads used by each concurrently running process/program (default is 1), for programs that support the use of multiple threads. For example, providing the option `-external_program_threads 4 -python_threads 4` will result in the launch of four MAFFT alignments, each using four threads (and thus 16 threads in total).
+4. The script option `-external_program_threads` specifies the number of threads used by each concurrently running process/program (default is 1), for programs that support the use of multiple threads. For example, providing the options `-external_program_threads 4 -python_threads 4` will result in the launch of four MAFFT alignments, each using four threads (and thus 16 threads in total).
 
 ---
 
