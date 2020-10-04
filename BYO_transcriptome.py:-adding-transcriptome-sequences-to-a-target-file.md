@@ -189,7 +189,7 @@ Most steps in the script pipeline write results to a separate folder, which can 
 
 - **`15_final_seqs_alignments`**
 
-   Per-gene alignments from fast files in folder `11_final_seqs`. These are provided for troubleshooting and diagnostic purposes.
+   Single gene alignments from fasta files in folder `11_final_seqs`. These are provided for troubleshooting and diagnostic purposes.
 
 - **`16_final_seqs_alignments_with_warnings`**
 
