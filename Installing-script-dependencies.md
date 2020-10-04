@@ -69,4 +69,4 @@ Set this up...
 [4]: https://www.ebi.ac.uk/about/vertebrate-genomics/software/exonerate/ "Link to EXONERATE download page"
 [5]: http://hmmer.org/ "Link to HMMER download page"
 [6]: https://mafft.cbrc.jp/alignment/software/ "Link to MAFFT download page"
-[7]: https://bioconda.github.io/user/install.html#set-up-channels "Link the conda channel setup"
+[7]: https://bioconda.github.io/user/install.html#set-up-channels "Link to the conda channel setup"
