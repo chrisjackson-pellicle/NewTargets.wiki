@@ -6,7 +6,7 @@ The `BYO_transcriptome.py` script can be used to add sequences from any transcri
 
 1. Generate an **alignment** for each gene in your existing target file.
 
-2. Create a Hidden Markov Model (**HMM**) profile using HMMER from each alignment.
+2. Create a Hidden Markov Model (**HMM**) profile from each alignment, using HMMER.
 
 3. For each HMM, **search** each transcriptome in the user-provided folder.
 
