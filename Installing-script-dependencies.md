@@ -29,7 +29,7 @@ Set this up...
 ---
 # BYO_transcriptomes.py
 
-This script requires has some additional dependencies. The full list of requirements is:
+This script has some additional dependencies. The full list of requirements is:
 
 - Python 3.7 or higher
 - [BioPython][1] 1.76 or higher
