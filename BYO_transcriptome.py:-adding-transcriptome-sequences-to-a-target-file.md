@@ -65,7 +65,7 @@ To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.
 
 1. In the summary report, the sum of new sequences added might differ slightly from the difference between the total number of sequences in the original vs new target files, if the transcriptomes searched already have sequences present in the target file provided.
 
-2. If you are providing your own target taxon names for use in transcriptome hit trimming and frameshift correction (using the -trim_to_refs <taxon_name> option), you need to provide each taxon name separately e.g.
+2. If you are providing your own target taxon names for use in transcriptome hit trimming and frameshift correction (using the `-trim_to_refs <taxon_name>` option), you need to provide each taxon name separately e.g.
 
     `-trim_to_refs species1_name -trim_to_refs species2_name`
 
