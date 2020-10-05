@@ -173,7 +173,7 @@ Most steps in the script pipeline write results to a separate folder, which can 
 
 - **`11_final_seqs`**
 
-   Per-gene fasta files containing both transcriptome hits (post-grafting and frameshift correction) and original target file sequences. These fasta files are combined to produce the final target file `BYO_target.fasta` in folder `17_mega_target_file`.
+   Per-gene fasta files containing both transcriptome hits (post-grafting and frameshift correction) and original target file sequences. These fasta files are combined to produce the final target file `BYO_target.fasta` in folder `17_mega_target_file`. Note that if the script has not run to completion, these fasta files might still contain sequences with frameshifts. 
 
 - **`12_gene_sequences_with_frameshifts`**
 
