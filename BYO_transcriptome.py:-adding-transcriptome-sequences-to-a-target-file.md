@@ -165,23 +165,23 @@ Most steps in the script pipeline write results to a separate folder, which can 
 
 - **`09_grafting_sequence_alignments`**
 
-   Description here.
+   A folder for each gene that had transcriptome hits requiring grafting. Each folder contains a fasta file with an alignment of the transcriptome hit and the closest related sequence from the original target file.  
 
 - **`10_seqs_to_add`**
 
-   Description here.
+   Per-gene fasta files containing transcriptome hit sequences (post-grafting) to be added to the target file. 
 
 - **`11_final_seqs`**
 
-   Description here.
+   Per-gene fasta files containing both transcriptome hits (post-grafting and frameshift correction) and original target file sequences. These fasta files are combined to produce the final target file `BYO_target.fasta` in folder `17_mega_target_file`.
 
 - **`12_gene_sequences_with_frameshifts`**
 
-   Description here.
+   A folder for each gene that had transcriptome hits containing frameshifts/internal stop-codons. Each folder contains a fasta files with the corresponding transcriptome hits sequences.
 
 - **`13_gene_sequences_with_uncorrected_frameshifts`**
 
-   A folder for each gene where sequence frameshift/internal stop-codon corrections were *unsuccessfully* attempted using Exonerate. Each folder contains a fasta file of transcript hits that could not be corrected.
+   A folder for each gene where sequence frameshift/internal stop-codon corrections were *unsuccessfully* attempted using Exonerate. Each folder contains a fasta file with transcriptome hits that could not be corrected.
 
 - **`14_gene_exonerate_results`**
 
