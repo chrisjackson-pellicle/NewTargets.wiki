@@ -48,6 +48,8 @@ To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.
         GAAGTGAACTGTGTTGCTTGTGGGTTTCTT...
     	etc.
 
+    **Note**: The expectation is that the target file used as input to `BYO_transcriptome.py` contains protein-coding nucleotide sequences that translate correctly in frame 1. This is particularly important if the target file will be used with HybPiper. However, `BYO_transcriptome.py` allows for input target file sequences that translate without stop codons in one of the forwards frames; it will correct the starting nucleotide of sequences in the output target file to ensure that they begin in frame 1. 
+
 2. Your transcriptomes should be named with a unique identifier; this can optionally be followed by a dash and additional text, e.g.:
 
         AVJK.fa
@@ -72,8 +74,6 @@ To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.
 3. The script option `-python_threads` effectively allows the user to specify the number of processes/programs (e.g. MAFFT alignments) that the script will launch concurrently. For example, providing the option `-python_threads 4` will result in four MAFFT gene alignments being launched at the same time, each running on a single thread by default (see below). 
 
 4. The script option `-external_program_threads` specifies the number of threads used by each concurrently running process/program (default is 1), for programs that support the use of multiple threads. For example, providing the options `-external_program_threads 4 -python_threads 4` will result in the launch of four MAFFT alignments, each using four threads (and thus 16 threads in total).
-
-5. The expectation is that the target file used as input to `BYO_transcriptome.py` contains protein-coding nucleotide sequences that translate correctly in frame 1. This is particularly important if the target file will be used with HybPiper. However, `BYO_transcriptome.py` allows for input target file sequences that translate without stop codons in one of the forwards frames; it will correct the starting nucleotide of sequences in the output target file to ensure that they begin in frame 1. 
 ---
 
 ## Full options for `BYO_transcriptome.py`
