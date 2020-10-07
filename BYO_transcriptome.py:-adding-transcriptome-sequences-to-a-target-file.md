@@ -48,7 +48,7 @@ To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.
         GAAGTGAACTGTGTTGCTTGTGGGTTTCTT...
     	etc.
 
-    **Note**: The expectation is that the target file used as input to `BYO_transcriptome.py` contains protein-coding nucleotide sequences that translate correctly in frame 1. This is particularly important if the target file will be used with HybPiper. However, `BYO_transcriptome.py` allows for input target file sequences that translate without stop codons in one of the forwards frames; it will correct the starting nucleotide of sequences in the output target file to ensure that they begin in frame 1. 
+    **Note**: The expectation is that the input target file contains protein-coding nucleotide sequences that translate correctly in frame 1. This is particularly important if the target file will be used with HybPiper. However, `BYO_transcriptome.py` allows for input target file sequences that translate without stop codons in one of the forwards frames; it will correct the starting nucleotide of sequences in the output target file to ensure that they begin at frame 1. 
 
 2. Your transcriptomes should be named with a unique identifier; this can optionally be followed by a dash and additional text, e.g.:
 
