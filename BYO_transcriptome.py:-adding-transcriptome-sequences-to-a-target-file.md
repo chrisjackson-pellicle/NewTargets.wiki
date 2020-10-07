@@ -62,6 +62,7 @@ To reiterate: if transcriptome hits are grafted (as noted in the fasta header e.
         PPPZ-SOAPdenovo-Trans-assembly.fa
         etc.	
 
+    **Note**: Your transcriptomes can be zipped in `.zip`, `.gz` or `.bz2` format. They will be unzipped when the script runs. 
 
 ## General considerations
 
@@ -93,7 +94,7 @@ positional arguments:
                         named following the convention e.g. >AJFN-4471
   transcriptomes_folder
                         Folder containing transcriptome files. These can
-                        optionally be zipped in .gz or .bz2 format
+                        optionally be zipped in .zip, .gz or .bz2 format
 
 optional arguments:
   -h, --help            show this help message and exit
