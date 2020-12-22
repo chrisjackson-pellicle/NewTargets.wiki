@@ -14,7 +14,7 @@ If you are using the [conda][2] package and environment manager (recommended), y
 ```
 conda create --name NewTargets python=3.7
 conda activate NewTargets
-conda install -c anaconda biopython
+conda install -c anaconda biopython=1.76
 conda install pandas
 ```
 
