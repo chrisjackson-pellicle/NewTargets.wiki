@@ -32,7 +32,7 @@ Set this up...
 This script has some additional dependencies. The full list of requirements is:
 
 - Python 3.7 or higher
-- [BioPython][1] 1.76
+- [BioPython][1] 1.76 or higher
 - [EXONERATE][4] 2.4.0
 - [HMMER][5] 3.2.1 or higher
 - [MAFFT][6] 7.407 or higher
