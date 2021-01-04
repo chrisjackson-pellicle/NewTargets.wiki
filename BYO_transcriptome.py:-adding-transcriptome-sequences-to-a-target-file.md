@@ -108,7 +108,7 @@ optional arguments:
                         number of threads for HMMer, mafft, default is 1
   -length_percentage <float>
                         length percentage cut-off for grafting or discarding,
-                        default is 0.85
+                        default is 1.00
   -hmmsearch_evalue <number in scientific notation; default is 1e-50>
                         Evalue threshold for searching transcriptomes with
                         HMMprofiles, default is 1e-50
@@ -120,6 +120,12 @@ optional arguments:
   -skip_exonerate_frameshift_fix
                         Do not use Exonerate to fix frameshifts; discard such
                         sequences instead
+  -graft_closest        If grafting transcriptome hits beneath the 
+                        -length_percentage value (default), graft with the 
+                        highest identity original target file sequence rather 
+                        than the longest original sequence
+  -discard_short        Discard transcriptome hits beneath the 
+                        -length_percentage value rather than grafting
 ```
 ---
 
