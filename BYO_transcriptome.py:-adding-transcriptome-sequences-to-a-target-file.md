@@ -139,6 +139,9 @@ If everything goes according to plan, the **two main output folders** of interes
 
 Most steps in the script pipeline write results to a separate folder, which can be useful for troubleshooting. These are:
 
+- **`00_transcriptomes_renamed`**
+
+   Renamed transcriptome fasta files. 
 
 - **`01_target_gene_fasta_files`**
 
@@ -174,7 +177,7 @@ Most steps in the script pipeline write results to a separate folder, which can 
 
 - **`09_grafting_sequence_alignments`**
 
-   A folder for each gene that had transcriptome hits requiring grafting. Each folder contains a fasta file with an alignment of the transcriptome hit and the closest related sequence from the original target file.  
+   A folder for each gene that had transcriptome hits requiring grafting. Each folder contains a fasta file with an alignment of the transcriptome hit and the closest related sequence from the original target file. A fasta file with an alignment of the transcriptome hit and the longest sequence from the original target file may also be present.
 
 - **`10_seqs_to_add`**
 
